@@ -2136,8 +2136,10 @@ Change fr Prev: 56
 |WebGLDrawBuffers |false | | |
 |WebGLDrawBuffers.drawBuffersWEBGL |false | | |
 |WebGLDrawInstancedBaseVertexBaseInstance |false | | |
-|WebGLDrawInstancedBaseVertexBaseInstance.drawArraysInstancedBaseInstanceWEBGL  |false | | |
-|WebGLDrawInstancedBaseVertexBaseInstance.drawElementsInstancedBaseVertexBaseInstanceWEBGL |false | | |
+|WebGLDrawInstancedBaseVertexBaseInstance  
+.drawArraysInstancedBaseInstanceWEBGL  |false | | |
+|WebGLDrawInstancedBaseVertexBaseInstance  
+.drawElementsInstancedBaseVertexBaseInstanceWEBGL |false | | |
 |WebGLLoseContext |false | | |
 |WebGLLoseContext.loseContext |false | | |
 |WebGLLoseContext.restoreContext |false | | |
@@ -2147,8 +2149,10 @@ Change fr Prev: 56
 |WebGLMultiDraw.multiDrawElementsInstancedWEBGL |false | | |
 |WebGLMultiDraw.multiDrawElementsWEBGL |false | | |
 |WebGLMultiDrawInstancedBaseVertexBaseInstance |false | | |
-|WebGLMultiDrawInstancedBaseVertexBaseInstance.multiDrawArraysInstancedBaseInstanceWEBGL |false | | |
-|WebGLMultiDrawInstancedBaseVertexBaseInstance.multiDrawElementsInstancedBaseVertexBaseInstanceWEBGL |false | | |
+|WebGLMultiDrawInstancedBaseVertexBaseInstance 
+.multiDrawArraysInstancedBaseInstanceWEBGL |false | | |
+|WebGLMultiDrawInstancedBaseVertexBaseInstance  
+.multiDrawElementsInstancedBaseVertexBaseInstanceWEBGL |false | | |
 |WebGLTexture.lastUploadedVideoFrameWasSkipped |false | | |
 |WebGLTexture.lastUploadedVideoHeight |false | | |
 |WebGLTexture.lastUploadedVideoTimestamp |false | | |
